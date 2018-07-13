@@ -1,3 +1,3 @@
-webSite : [Cube ON](hhtp://cubeon.co.in)
-Github : [Github](https://wooriapt.github.io)
-Mideum : [Medium](https://medium.com/@cube_ON)
+[Cube ON](hhtp://cubeon.co.in) |
+[Github](https://wooriapt.github.io) |
+[Medium](https://medium.com/@cube_ON)
