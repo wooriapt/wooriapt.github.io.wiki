@@ -6,7 +6,8 @@ Peer to Peer Crypto exchange Why CUBE ON was created
 Transactions over the internet are mostly governed by financial institutions like PayPal and Credit Card companies. 
 With the high lifetime value of Credit Card holders and the lack of alternatives for merchants, financial institutions are inherently biased towards customers when dispute arises.
 
-Lack of competition causes fees to be high. 
+Lack of competition causes fees to be high.
+ 
 A certain percentage of buyer fraud, transaction fees and currency conversion fees is unavoidable.
 
 These added costs cause a taxation effect, increasing prices for honest customers and reducing profits for merchants.
