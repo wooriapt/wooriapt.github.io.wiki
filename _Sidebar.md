@@ -15,4 +15,4 @@
 **Translation**
 - [[Korea] Home](https://github.com/wooriapt/wooriapt.github.io/wiki/%5BKorean%5D-home "[Korea] Home")
 - [[Korea] LitePaper](https://github.com/wooriapt/wooriapt.github.io/wiki/Lite-paper "[Korea] LitePaper")
-- WhitePaper
+- [[Korea] WhitePaper](https://github.com/wooriapt/wooriapt.github.io/wiki/White-Paper "[Korea] WhitePaper")
