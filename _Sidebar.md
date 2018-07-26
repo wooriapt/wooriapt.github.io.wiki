@@ -13,4 +13,6 @@
 **Cube On Lab**
 
 **Translation**
-
+- [[Korea] Home](https://github.com/wooriapt/wooriapt.github.io/wiki/%5BKorean%5D-home "[Korea] Home")
+- [[Korea] LitePaper](https://github.com/wooriapt/wooriapt.github.io/wiki/Lite-paper "[Korea] LitePaper")
+- WhitePaper
