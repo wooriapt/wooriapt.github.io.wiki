@@ -1,11 +1,10 @@
 **Basics**
-
-* Home
-* Community info
-* Lite paper
-* White Paper
-* Why CUBE ON was created
-* XCB Arbitration & Utility Token
+* [Home](https://github.com/wooriapt/wooriapt.github.io/wiki "Home")
+* [Community info](https://github.com/wooriapt/wooriapt.github.io/wiki/Community-info "Community info")
+* [Lite paper](https://github.com/wooriapt/wooriapt.github.io/wiki/Lite-paper "Lite paper")
+* [White Paper](https://github.com/wooriapt/wooriapt.github.io/wiki/ "White Paper")
+* [Why CUBE ON was created](https://github.com/wooriapt/wooriapt.github.io/wiki/Why-CUBE-ON-was-created "Why CUBE ON was created")
+* [XCB Arbitration & Utility Token](https://github.com/wooriapt/wooriapt.github.io/wiki/XCB-Arbitration-&-Utility-Token "XCB Arbitration & Utility Token")
 
 **Ethereum**
-* Ethereum FAQs
+* [Ethereum FAQs](https://github.com/wooriapt/wooriapt.github.io/wiki/Ethereum-FAQs "Ethereum FAQs")
