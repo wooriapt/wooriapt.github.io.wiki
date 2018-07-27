@@ -1,4 +1,4 @@
-![Go Logo](https://github.com/wooriapt/wooriapt.github.io/blob/master/images/small-blockchain.jpg)  
+![Go Logo](https://github.com/wooriapt/wooriapt.github.io/blob/master/images/small-blockchain.jpg)Cube on    
 
 
 **Basics**
