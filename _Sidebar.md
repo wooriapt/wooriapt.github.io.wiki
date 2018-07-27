@@ -1,3 +1,6 @@
+![Go Logo](https://github.com/wooriapt/wooriapt.github.io/blob/master/images/small-blockchain.jpg)  
+
+
 **Basics**
 * [Home](https://github.com/wooriapt/wooriapt.github.io/wiki "Home")
 * [Community info](https://github.com/wooriapt/wooriapt.github.io/wiki/Community-info "Community info")
