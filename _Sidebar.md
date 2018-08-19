@@ -10,8 +10,8 @@
 * [XCB Arbitration & Utility Token](https://github.com/wooriapt/wooriapt.github.io/wiki/XCB-Arbitration-&-Utility-Token "XCB Arbitration & Utility Token")
 
 **Ethereum**
-* [Ethereum FAQs](https://github.com/wooriapt/wooriapt.github.io/wiki/Ethereum-FAQs "Ethereum FAQs")
-* Application Programming Interface (API)
+* [Ethereum FAQs](https://github.com/wooriapt/wooriapt.github.io/wiki/Ethereum-FAQs "Ethereum FAQs")  
+* [Application Programming Interface](https://github.com/wooriapt/wooriapt.github.io/wiki/Application-Programming-Interface-(API) "Application Programming Interface")
 * [R&D](https://github.com/wooriapt/wooriapt.github.io/wiki/R&D "R&D")
 
 **Cube On Lab**
