@@ -17,7 +17,8 @@
 **Cube On Lab**
 * [Estonia Blockchin Lab](https://github.com/wooriapt/wooriapt.github.io/wiki/Estonia-Blockchin-Lab-Project)
 
-**Environmental Blockchain Incentive Solution:EBIS**  
+**EBIS**   
+Environmental Blockchain Incentive Solution.   
 * [EBIS White Paper](https://github.com/wooriapt/wooriapt.github.io/wiki/EBIS-White-Paper)
 
 **Translation**
