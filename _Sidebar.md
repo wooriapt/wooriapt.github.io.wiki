@@ -16,6 +16,7 @@
 
 **Cube On Lab**
 * [Estonia Blockchin Lab](https://github.com/wooriapt/wooriapt.github.io/wiki/Estonia-Blockchin-Lab-Project)
+* [EBIS White Paper]()
 
 **Translation**
 - [[Korea] Home](https://github.com/wooriapt/wooriapt.github.io/wiki/%5BKorean%5D-home "[Korea] Home")
