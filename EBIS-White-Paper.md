@@ -13,9 +13,9 @@
 
 - Communication Channels 
 
-[![_config.yml]({{ site.baseurl }}/assets/img/join_team_channel.png){: width="40" height="40"}](https://xwarewallet.slack.com/messages/C7RPB5D37/)
+[![_config.yml]({{ site.baseurl }}https://wooriapt.github.io/Xwarewallet/assets/img/join_team_channel.png){: width="40" height="40"}](https://xwarewallet.slack.com/messages/C7RPB5D37/)
 [#Join us on Slack](https://xwarewallet.slack.com/messages/C7RPB5D37/)
-
+https://wooriapt.github.io/Xwarewallet/assets/img/join_team_channel.png
 -------------------------------
 
 [More whitepaper agenda](./whitepaper agenda.md)  
