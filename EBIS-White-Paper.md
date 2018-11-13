@@ -106,16 +106,6 @@
 
 ------------------------------------------------------------------------------
 
----
-title: Environmental Blockchain Incentive Solution White Paper
-layout: default
-category: [issues]
-date: 2018-11-06
-description: Environmental Blockchain Incentive Solution(EBIS)
-
----
-
-
 ## Environmental Blockchain Incentive Solution Foundation
 
 ### Prologue 우리가 해결하려는 문제 
